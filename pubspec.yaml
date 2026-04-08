@@ -1,0 +1,20 @@
+name: spotlight_guide
+description: "高度可定制的 Flutter 聚光灯引导组件，支持多步骤引导、自定义高亮形状、动画过渡、工具提示自动定位等功能。"
+version: 1.0.0
+homepage: https://github.com/chole888/spotlight_guide
+repository: https://github.com/chole888/spotlight_guide
+
+environment:
+  sdk: ^3.2.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
